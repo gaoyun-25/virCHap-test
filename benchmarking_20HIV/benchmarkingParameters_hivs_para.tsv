@@ -1,0 +1,40 @@
+mainPath	/hdd_data/gaoyun/poly/virus/data/20HIV/
+longReadMethod	ont	clr	hifi
+reference	speciesName:HIV	refName:OR483991
+genomes	OR484006	OR483988	OR484012	OR483999	OR483976	OR483982	OR483994	OR483989	OR483985	OR484004	OR484024	OR466100	OR466093	OR483977	OR466094	OR466113	OR483980	OR483979	OR483970	OR454050
+diff	1	0
+coverages	10	30
+num_strains	10
+lengths	2000
+threads	4
+max_ID	0.001	0.005	0.01	0.03	0.05	0.08	0.1	0.01	0.01	0.01	0.01	0.01
+min_len	0	0	0	0	0	0	0	0	0	0	0	0
+min_ovl	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1
+min_sim	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3
+min_overlap	25	25	25	25	25	25	25	25	25	25	25	25
+min_ovl_len	5	5	5	5	5	5	5	5	5	5	5	5
+min_sim_first	0.95	0.95	0.95	0.95	0.95	0.95	0.95	0.8	0.9	0.95	0.98	1.0
+min_overlap_len_first	25	25	25	25	25	25	25	25	25	25	25	25
+min_ovl_len_first	10	10	10	10	10	10	10	10	10	10	10	10
+min_abundance	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001
+
+#max_ID	0.01	0.01	0.01	0.01	0.01
+#min_len	0	0	0	0	0
+#min_ovl	0.1	0.1	0.1	0.1	0.1
+#min_sim	0.3	0.3	0.3	0.3	0.3
+#min_overlap	25	25	25	25	25
+#min_ovl_len	5	5	5	5	5
+#min_sim_first	0.8	0.9	0.95	0.98	1
+#min_overlap_len_first	25	25	25	25	25
+#min_ovl_len_first	10	10	10	10	10
+#min_abundance	0.001	0.001	0.001	0.001	0.001
+igda_r	25	5	10	15
+igda_l	1000	0
+igda_q	100	50
+strainline_topk	50	100	150
+strainline_minSeedLen	3000	2000	1000
+haplodmf_w	0.2	0.1
+rvhaplo_mcl_inflation	2	1.4	4	6
+rvhaplo_lar_cluster	50	20	30	40
+devider_preset	nanopore-r9	old-long-reads	hi-fi
+# ont,clr,hifi

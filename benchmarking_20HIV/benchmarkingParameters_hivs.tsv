@@ -1,0 +1,25 @@
+mainPath	/hdd_data/gaoyun/poly/virus/data/20HIV/
+#longReadMethod	ont
+longReadMethod	ont	clr	hifi
+reference	speciesName:HIV	refName:OR483991
+genomes	OR484006	OR483988	OR484012	OR483999	OR483976	OR483982	OR483994	OR483989	OR483985	OR484004	OR484024	OR466100	OR466093	OR483977	OR466094	OR466113	OR483980	OR483979	OR483970	OR454050
+diff	1	0
+coverages	10	30
+num_strains	2	4	6	8	10	12	14	16	18	20
+lengths	2000	4000
+threads	4
+max_ID	0.01
+min_len	0
+min_ovl	0.1
+min_sim	0.3
+min_overlap	25
+min_ovl_len	5
+#min_sim_first	0.95	0.98 # ont pb
+min_sim_first	0.95
+min_overlap_len_first	25
+min_ovl_len_first	10
+min_abundance	0.001
+# reference	speciesName:HIV	refName:OR483991.1.fasta  8971
+# 8962,8971,8981,8980,8975,9011,8977,8971,8953,8961,,
+# 8989,8991,8973,8978,8983,9006,8997,8994,8974,8975
+#OR466092,OR454048,OR496828, OR483973

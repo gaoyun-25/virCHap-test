@@ -1,0 +1,30 @@
+mainPath	/hdd_data/gaoyun/poly/virus/data/SARS_HAT-24/
+longReadMethod	ont
+reference	speciesName:SARS_HAT-24	refName:GCF_009858895.2_ASM985889v3_genomic
+genomes	Beta	Eta	Lambda	Omicron	Kappa	Epsilon
+read_ids	SRR18680774	SRR18680775	SRR18680776	SRR18680779	SRR18680780	SRR18680782
+strainCoverages	244.98	537.664	295.303	320.986	333.445	902.837
+merged_id	6ont
+genomeSize	29903
+threads	4
+max_ID	0.01
+min_len	0
+min_ovl	0.1
+min_sim	0.3
+min_overlap	25
+min_ovl_len	5
+min_sim_first	0.95
+min_overlap_len_first	25
+min_ovl_len_first	10
+min_abundance	0.001
+#read_ids	SRR18680774	SRR18680775	SRR18680776	SRR18680779	SRR18680780	SRR18680781	SRR18680782	SRR18680783
+#genomes	EPI_ISL_1615591	EPI_ISL_1660405	EPI_ISL_1494722	EPI_ISL_6814922	EPI_ISL_1660480	EPI_ISL_1033027	EPI_ISL_717710	EPI_ISL_717702
+#strain	names	Beta	Eta	Lambda	Omicron	Kappa	Alpha	Epsilon	N_A
+#name	nCoV_2463	nCoV_2444	nCoV_2431	RCoV1933	RCoV0206	RCoV0066	nCoV_1646	nCoV_1629
+#max_ID	0.01
+#min_len	0
+#min_ovl	0.1	0.3 (无)
+#min_sim	0.3 （无）
+#min_overlap(precision 大)	30,20,15,30,50,30,50	30
+#min_ovl_len(recall 小)	5,5,5,10,15,15,10	10
+#min_sim_first	0.95

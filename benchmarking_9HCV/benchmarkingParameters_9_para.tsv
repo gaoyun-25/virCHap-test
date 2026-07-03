@@ -1,0 +1,29 @@
+mainPath	/hdd_data/gaoyun/poly/virus/data/9HCV/
+longReadMethod	ont
+reference	speciesName:HCV	refName:EU255989
+genomes	EU255965	EU255973	EU255980	EU255981	EU255982	EU155339	EU155344	EU234065	EU255983
+ratio	1,3,7,9,12,15,20,25,30
+coverages	30
+lengths	2000
+genomeSize	9311
+threads	4
+max_ID	0.01	0.03	0.05	0.08	0.1	0.005	0.001	0.01	0.01	0.01	0.01
+min_len	0	0	0	0	0	0	0	0	0	0	0
+min_ovl	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1
+min_sim	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3
+min_overlap	25	25	25	25	25	25	25	25	25	25	25
+min_ovl_len	5	5	5	5	5	5	5	5	5	5	5
+min_sim_first	0.95	0.95	0.95	0.95	0.95	0.95	0.95	0.98	0.90	1	0.80
+min_overlap_len_first	25	25	25	25	25	25	25	25	25	25	25
+min_ovl_len_first	10	10	10	10	10	10	10	10	10	10	10
+min_abundance	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001	0.001
+igda_r	25	5	10	15
+igda_l	1000	0
+igda_q	100	50
+strainline_topk	50	100	150
+strainline_minSeedLen	3000	2000	1000
+haplodmf_w	0.2	0.1
+rvhaplo_mcl_inflation	2	1.4	4	6
+rvhaplo_lar_cluster	50	20	30	40
+devider_preset	nanopore-r9	old-long-reads	hi-fi
+# ont,clr,hifi

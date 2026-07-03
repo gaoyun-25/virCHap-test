@@ -1,0 +1,23 @@
+mainPath	/hdd_data/gaoyun/poly/virus/data/7Norovirus/
+longReadMethod	ont
+reference	speciesName:norovirus	refName:MW661279.1
+genomes	MW661283.1	MW661278.1	MW661264.1	MW661261.1	MW661260.1	MW661259.1	MW661258.1
+# BMH19-137， BMH19-127， BMH19-097，BMH19-094，BMH19-093，BMH19-092，BMH19-090
+read_ids	SRR13951160	SRR13951165	SRR13951181	SRR13951184	SRR13951185	SRR13951186	SRR15525305
+# 800-7000bp
+strainCoverages	583.045	3691.27	92.4324	803.993	1511.33	415.3	687.398
+# 2500-7000
+#strainCoverages	197.307	3006.09	66.5308	548.778	1344.89	345.101	487.376
+merged_id	7ont
+genomeSize	7551
+threads	4
+max_ID	0.01
+min_len	0
+min_ovl	0.1
+min_sim	0.3
+min_overlap	25
+min_ovl_len	5
+min_sim_first	0.95
+min_overlap_len_first	25
+min_ovl_len_first	10
+min_abundance	0.001

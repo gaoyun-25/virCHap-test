@@ -1,0 +1,3 @@
+ont 95; --identity 95,99,2.5; an okay (but not great) R10.4.1 Nanopore sequencing
+clr  ; PacBio RS II reads from 2016
+hifi ; PacBio Sequel IIe HiFi reads from 2021

@@ -1,0 +1,19 @@
+mainPath	/hdd_data/gaoyun/poly/virus/data/VZV/
+longReadMethod	ont
+reference	speciesName:VZV	refName:GCF_000858285.1_ViralProj15198_genomic
+genomes	MH709317.1	DQ479960.1	DQ479955.1	AY548171.1	KF811485.1	DQ479954.1
+strains	2	3	4	5	6
+ratios	0	10
+coverages	30	10
+threads	4
+max_ID	0.03
+min_len	0
+min_ovl	0.1
+min_sim	0.3
+min_overlap	25
+min_ovl_len	5
+min_sim_first	0.95
+min_overlap_len_first	25
+min_ovl_len_first	10
+min_abundance	0.001
+genomeSize	124884
